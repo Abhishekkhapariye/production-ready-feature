@@ -1,0 +1,17 @@
+[33mcommit b2017db5c9ed3a6ae5481a472b820b63365e142f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Abhishek-Khapariye <abhishekkhapariye@gmail.com>
+Date:   Mon Nov 30 02:52:55 2026 +0530
+
+    Ignore application.yml
+
+[33mcommit cf0617540b6034461ca66b17bf16c98d2ca5cb7b[m
+Author: Abhishek-Khapariye <abhishekkhapariye@gmail.com>
+Date:   Mon Nov 30 02:50:26 2026 +0530
+
+    Initial commit without secrets
+
+[33mcommit 10d5d212dfbfbe6e7955768acb4f3d621d335a48[m
+Author: Abhishek-Khapariye <abhishekkhapariye@gmail.com>
+Date:   Mon Nov 30 02:21:11 2026 +0530
+
+    commit1 by prod ready project
